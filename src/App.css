@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;700&display=swap");
+
+:root {
+  --Blue600: hsl(185, 75%, 39%);
+  --Navy950: hsl(229, 23%, 23%);
+  --Gray500: hsl(227, 10%, 46%);
+  --Gray100: hsl(225, 10%, 92%);
+  --White: hsl(0, 0%, 100%);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Kumbh Sans", sans-serif;
+  background-color: var(--Blue600);
+  background-image:
+    url("./assets/images/bg-pattern-top.svg"),
+    url("./assets/images/bg-pattern-bottom.svg");
+  background-position:
+    right 52vw bottom 50vh,
+    left 48vw top 50vh;
+  background-repeat: no-repeat, no-repeat;
+}
+.main-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* padding: 20px; */
+}
+.profile-card {
+  background-color: var(--White);
+  /* margin: 30px; */
+  border-radius: 15px;
+  overflow: hidden;
+}
+.card-header {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.avatar {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  border: 5px solid var(--White);
+  margin-top: -50px;
+}
+.name {
+  font-size: 24px;
+  letter-spacing: 1px;
+  color: var(--Navy950);
+  padding-top: 20px;
+}
+.age {
+  color: var(--Gray500);
+  font-weight: 100;
+}
+.city {
+  color: var(--Gray500);
+  letter-spacing: 1px;
+  padding-bottom: 25px;
+  padding-top: 15px;
+}
+.card-footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  text-align: center;
+  border-top: 1px solid var(--Gray100);
+  padding: 25px;
+}
+.stat h2 {
+  color: var(--Navy950);
+}
+.stat p {
+  color: var(--Gray500);
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+.attribution {
+  margin-top: 50px;
+  font-size: 13px;
+  text-align: center;
+  color: white;
+}
+.attribution a {
+  color: var(--Navy950);
+  font-weight: 600;
+  transition: color 0.3s ease;
+  text-decoration: none;
+}
+.attribution a:hover {
+  color: var(--Gray500);
+}
+@media (max-width: 340px) {
+  body {
+    scale: 0.8;
+  }
+}
