@@ -27,8 +27,8 @@ This is a solution to the [Profile card component challenge on Frontend Mentor](
 
 ### Links
 
-- Solution URL: [Add your Frontend Mentor solution URL here]
-- Live Site URL: [Add your live site URL here]
+- Solution URL: ([ Frontend Mentor solution URL](https://www.frontendmentor.io/solutions/profile-card-component-solution-fqt_FuaEke))
+- Live Site URL: ([live site URL](https://ayoubsasi20.github.io/Profile-card-component-solution/))
 
 ## My process
 
